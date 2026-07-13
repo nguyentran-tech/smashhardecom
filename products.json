@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1001,
+        "brand": "Yonex",
+        "name": "Yonex Astrox 88D Play",
+        "price": 369,
+        "image": "images/astrox_88d_play.avif",
+        "color": "Black/Silver"
+    },
+    {
+        "id": 1002,
+        "brand": "Victor",
+        "name": "Victor AuraSpeed 8000",
+        "price": 269,
+        "image": "images/auraspeed_8000.avif",
+        "color": "White/Pastel"
+    },
+    {
+        "id": 1003,
+        "brand": "Lining",
+        "name": "Lining G-Force Slam",
+        "price": 239,
+        "image": "images/gforce_slam.avif",
+        "color": "Black/White"
+    },
+    {
+        "id": 1004,
+        "brand": "Victor",
+        "name": "Victor Thruster K HMR Pro",
+        "price": 339,
+        "image": "images/thruster_KHMRpro.avif",
+        "color": "Black/White"
+    },
+    {
+        "id": 1005,
+        "brand": "Hundred",
+        "name": "Hundred Flutter S Atk",
+        "price": 369,
+        "image": "images/hundred_flutter.avif",
+        "color": "Gold/White"
+    },
+    {
+        "id": 1006,
+        "brand": "Victor",
+        "name": "Victor Thruster Ryuga CLS",
+        "price": 449,
+        "image": "images/thruster_cls.avif",
+        "color": "White/Red"
+    }
+]
