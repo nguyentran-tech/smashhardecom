@@ -88,6 +88,18 @@ header {
     font-size: 18px;
 }
 
+.add-to-cart {
+    margin: 8px;
+    padding: 12px;
+    border: none;
+    border-radius: 16px;
+    background-color: skyblue;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
 footer {
     background-color: #1a1a1a;
     padding: 10px 20px;

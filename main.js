@@ -1,4 +1,6 @@
 const productContainer = document.querySelector('.product-container');
+const addCartBtns = document.querySelectorAll('.add-to-cart');
+let cart = [];
 
 fetch('products.json')
     .then(response => response.json()) //Convert raw data to JS array
@@ -14,6 +16,7 @@ function renderProducts(products) {
                 <img class="product-img" src="${product.image}"/>
                 <p class="name">${product.name}</p>
                 <p class="price">${product.price}.00 RM</p>
+                <button class="add-to-cart">Add to cart</button>
             </div>
         `;
     })
