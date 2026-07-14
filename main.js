@@ -1,6 +1,25 @@
 const productContainer = document.querySelector('.product-container');
-const addCartBtns = document.querySelectorAll('.add-to-cart');
 let cart = [];
+
+productContainer.addEventListener('click', function(event) {
+    if (event.target.classList.contains('add-to-cart')) {
+        const productId = Number(event.target.getAttribute('data-id'));
+
+        const existingItem = cart.find(function(item) {
+            return item.id === productId;
+        });
+
+        if (existingItem === undefined) {
+            cart.push({
+                "id": productId,
+                "quantity": 1
+            })
+        } else {
+            existingItem.quantity += 1;
+        }
+        console.log('Current cart: ', cart);
+    }
+})
 
 fetch('products.json')
     .then(response => response.json()) //Convert raw data to JS array
@@ -12,11 +31,11 @@ fetch('products.json')
 function renderProducts(products) {
     const productHtml = products.map(function(product) {
         return `
-            <div class="product-display" aria-label='${product.id}'>
+            <div class="product-display" data-id="${product.id}">
                 <img class="product-img" src="${product.image}"/>
                 <p class="name">${product.name}</p>
                 <p class="price">${product.price}.00 RM</p>
-                <button class="add-to-cart">Add to cart</button>
+                <button class="add-to-cart" data-id="${product.id}">Add to cart</button>
             </div>
         `;
     })
