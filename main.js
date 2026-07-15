@@ -1,4 +1,5 @@
 const productContainer = document.querySelector('.product-container');
+const cartNum = document.querySelector('.cart-num');
 let cart = [];
 
 productContainer.addEventListener('click', function(event) {
@@ -18,8 +19,17 @@ productContainer.addEventListener('click', function(event) {
             existingItem.quantity += 1;
         }
         console.log('Current cart: ', cart);
+        updateCart();
     }
 })
+
+function updateCart() {
+    const cartCount = cart.reduce(function(acc, currItem) {
+        return acc + currItem.quantity;
+    }, 0)
+    cartNum.innerText = cartCount;
+    console.log(cartCount);
+}
 
 fetch('products.json')
     .then(response => response.json()) //Convert raw data to JS array
