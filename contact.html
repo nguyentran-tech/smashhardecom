@@ -3,19 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>SmashHard</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <div class="logo">GoodPlay</div>
-        <div class="right">
-            <a href="contact.html">Contact Us</a>
-            <a href="#">Cart<span class="cart-num">1</span></a>
-        </div>
+        <div class="logo">SmashHard</div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="#">Cart<span class="cart-num">0</span></a></li>
+        </ul>
     </header>
-    <section class="product-container"></section>
+    <div class="contact-container">
+        <h2>Contact Form</h2>
+        <form id="contact">
+            <div class="form-field">
+                <label for="name">Name</label>
+                <input type="text" placeholder="Type your name">
+            </div>
+            <div class="form-field">
+                <label for="email">Email</label>
+                <input type="email" placeholder="Type your email">
+            </div>
+            <div class="form-field">
+                <label for="message">Message</label>
+                <textarea name="message" rows="4" cols="50" placeholder="Type your message"></textarea>
+            </div>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+    
     <footer>
         <div class="copyright">
             <p>Copyright <i class="fa fa-copyright"></i> 2026, GoodPlay - All Rights Reserved. Please respect our contents and photos.</p>

@@ -100,6 +100,40 @@ header {
     text-transform: uppercase;
 }
 
+.contact-container {
+    height: 100vh;
+    width: 100%;
+    padding: 20px;
+}
+
+#contact {
+    width: 30%;
+}
+
+#contact .form-field {
+    display: flex;
+    flex-direction: column;
+    margin: 16px 0;
+}
+
+.form-field input {
+    margin: 8px 0;
+    padding: 8px;
+}
+
+#contact button {
+    padding: 8px;
+    color: #fff;
+    font-weight: bold;
+    background-color: slategrey;
+    border: none;
+    cursor: pointer;
+}
+
+#contact textarea {
+    padding: 8px;
+}
+
 footer {
     background-color: #1a1a1a;
     padding: 10px 20px;
